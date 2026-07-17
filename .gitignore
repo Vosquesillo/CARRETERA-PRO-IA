@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Word
+~$*.docx
+~$*.doc
+
+# Logs
+*.log
+
+# Virtual Environment
+venv/
+
+# Environment
+.env
